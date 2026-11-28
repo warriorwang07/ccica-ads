@@ -24,10 +24,10 @@
     "enabled": true
   },
   {
-    "name": "设置面板 2026/11/29 03:17:01",
-    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ad/main/images/ad_settings.png?t=1795893420720",
+    "name": "设置面板 2026/11/29 03:18:47",
+    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ad/main/images/ad_settings.png?t=1795893527115",
     "imgMirrors": [
-      "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ad@main/images/ad_settings.png?t=1795893420720",
+      "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ad@main/images/ad_settings.png?t=1795893527115",
       "https://raw.githubusercontent.com/warriorwang07/ccied-ad/main/images/ad_settings.png"
     ],
     "link": "",
