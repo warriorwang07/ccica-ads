@@ -1,4 +1,11 @@
-# 格式: 坑位 | 主链 | 镜像1 | 镜像2 | 镜像3 | 权重
-main_top | https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_top.png | https://testingcf.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_top.png | https://fastly.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_top.png | https://raw.gitmirror.com/warriorwang07/ccied-ads/main/images/ad_main_top.png | 1
-main_bottom | https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_bottom.png | https://testingcf.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_bottom.png | https://fastly.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_bottom.png | https://raw.gitmirror.com/warriorwang07/ccied-ads/main/images/ad_main_bottom.png | 1
-settings | https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_settings.png | https://testingcf.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_settings.png | https://fastly.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_settings.png | https://raw.gitmirror.com/warriorwang07/ccied-ads/main/images/ad_settings.png | 1
+[
+  {
+    "name": "设置面板 2026/11/29 00:35:19",
+    "img": "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_settings.png",
+    "imgMirror": "https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_settings.png",
+    "link": "",
+    "position": "settings",
+    "weight": 1,
+    "enabled": true
+  }
+]
