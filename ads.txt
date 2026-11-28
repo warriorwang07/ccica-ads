@@ -1,14 +1,5 @@
 [
   {
-    "name": "设置面板 2026/11/29 00:35:19",
-    "img": "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_settings.png",
-    "imgMirror": "https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_settings.png",
-    "link": "",
-    "position": "settings",
-    "weight": 1,
-    "enabled": true
-  },
-  {
     "name": "主位·上块 2026/11/29 01:02:15",
     "img": "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_top.png",
     "imgMirror": "https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_main_top.png",
@@ -23,6 +14,15 @@
     "imgMirror": "https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_main_bottom.png",
     "link": "",
     "position": "main-bottom",
+    "weight": 1,
+    "enabled": true
+  },
+  {
+    "name": "设置面板 2026/11/29 01:02:51",
+    "img": "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_settings.png",
+    "imgMirror": "https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_settings.png",
+    "link": "",
+    "position": "settings",
     "weight": 1,
     "enabled": true
   }
