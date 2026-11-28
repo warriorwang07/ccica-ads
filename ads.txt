@@ -1,17 +1,5 @@
 [
   {
-    "name": "设置面板 2026/11/29 02:55:43",
-    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ad/main/images/ad_settings.png?t=1795892143239",
-    "imgMirrors": [
-      "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ad@main/images/ad_settings.png?t=1795892143239",
-      "https://raw.githubusercontent.com/warriorwang07/ccied-ad/main/images/ad_settings.png"
-    ],
-    "link": "",
-    "position": "settings",
-    "weight": 1,
-    "enabled": true
-  },
-  {
     "name": "主位·上块 2026/11/29 02:57:01",
     "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ad/main/images/ad_main_top.png?t=1795892220858",
     "imgMirrors": [
@@ -32,6 +20,18 @@
     ],
     "link": "",
     "position": "main-bottom",
+    "weight": 1,
+    "enabled": true
+  },
+  {
+    "name": "设置面板 2026/11/29 02:57:27",
+    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ad/main/images/ad_settings.png?t=1795892246766",
+    "imgMirrors": [
+      "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ad@main/images/ad_settings.png?t=1795892246766",
+      "https://raw.githubusercontent.com/warriorwang07/ccied-ad/main/images/ad_settings.png"
+    ],
+    "link": "",
+    "position": "settings",
     "weight": 1,
     "enabled": true
   }
