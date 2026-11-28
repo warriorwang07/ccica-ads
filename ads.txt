@@ -16,5 +16,14 @@
     "position": "main-bottom",
     "weight": 1,
     "enabled": true
+  },
+  {
+    "name": "设置面板 2026/11/28 21:32:59",
+    "img": "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ad@main/images/ad_settings.png",
+    "imgMirror": "https://raw.githubusercontent.com/warriorwang07/ccied-ad/main/images/ad_settings.png",
+    "link": "",
+    "position": "settings",
+    "weight": 1,
+    "enabled": true
   }
 ]
