@@ -24,7 +24,7 @@
     "enabled": true
   },
   {
-    "name": "设置面板 2026/11/29 02:31:01",
+    "name": "设置面板 2026/11/29 02:38:06",
     "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ad/main/images/ad_settings.png",
     "imgMirrors": [
       "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ad@main/images/ad_settings.png",
