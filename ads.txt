@@ -24,10 +24,10 @@
     "enabled": true
   },
   {
-    "name": "主位·下块 2026/11/29 19:29:53",
-    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_main_bottom.png?t=1795951792815",
+    "name": "主位·下块 2026/11/29 19:30:08",
+    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_main_bottom.png?t=1795951807867",
     "imgMirrors": [
-      "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_bottom.png?t=1795951792815",
+      "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_bottom.png?t=1795951807867",
       "https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_main_bottom.png"
     ],
     "link": "",
