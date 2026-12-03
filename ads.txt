@@ -1,10 +1,10 @@
 [
   {
     "name": "主位·上块 2026/11/29 19:29:36",
-    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_main_top.png?t=1795951775712",
+    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_main_top.png?t=1795951775712",
     "imgMirrors": [
-      "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_top.png?t=1795951775712",
-      "https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_main_top.png"
+      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_main_top.png?t=1795951775712",
+      "https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_main_top.png"
     ],
     "link": "",
     "position": "main-top",
@@ -13,10 +13,10 @@
   },
   {
     "name": "主位·下块 2026/11/29 19:30:08",
-    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_main_bottom.png?t=1795951807867",
+    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_main_bottom.png?t=1795951807867",
     "imgMirrors": [
-      "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_main_bottom.png?t=1795951807867",
-      "https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_main_bottom.png"
+      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_main_bottom.png?t=1795951807867",
+      "https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_main_bottom.png"
     ],
     "link": "",
     "position": "main-bottom",
@@ -25,10 +25,10 @@
   },
   {
     "name": "设置面板 2026/11/29 19:30:30",
-    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_settings.png?t=1795951829781",
+    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.png?t=1795951829781",
     "imgMirrors": [
-      "https://cdn.jsdelivr.net/gh/warriorwang07/ccied-ads@main/images/ad_settings.png?t=1795951829781",
-      "https://raw.githubusercontent.com/warriorwang07/ccied-ads/main/images/ad_settings.png"
+      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.png?t=1795951829781",
+      "https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.png"
     ],
     "link": "",
     "position": "settings",
