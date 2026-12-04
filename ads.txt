@@ -24,12 +24,12 @@
     "enabled": true
   },
   {
-    "name": "主位·上块 2026/12/4 17:38:59",
-    "img": "https://testingcf.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_main_top.png?t=1796377138393",
+    "name": "主位·上块 2026/12/4 21:18:32",
+    "img": "https://testingcf.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_main_top.v1796390309000.png?t=1796390311439",
     "imgMirrors": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_main_top.png?t=1796377138393",
-      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_main_top.png?t=1796377138393",
-      "https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_main_top.png"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_main_top.v1796390309000.png?t=1796390311439",
+      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_main_top.v1796390309000.png?t=1796390311439",
+      "https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_main_top.v1796390309000.png"
     ],
     "link": "",
     "position": "main-top",
