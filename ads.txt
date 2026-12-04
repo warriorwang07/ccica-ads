@@ -24,10 +24,10 @@
     "enabled": true
   },
   {
-    "name": "设置面板 2026/12/4 09:00:54",
-    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.png?t=1796346054227",
+    "name": "设置面板 2026/12/4 09:01:50",
+    "img": "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.png?t=1796346110025",
     "imgMirrors": [
-      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.png?t=1796346054227",
+      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.png?t=1796346110025",
       "https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.png"
     ],
     "link": "",
