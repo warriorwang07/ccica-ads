@@ -26,12 +26,12 @@
     "enabled": true
   },
   {
-    "name": "设置面板 2026/12/5 20:57:31",
-    "img": "https://testingcf.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.v1796475447998.png?t=1796475450784",
+    "name": "设置面板 2026/12/5 21:40:05",
+    "img": "https://testingcf.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.v1796478001992.png?t=1796478005321",
     "imgMirrors": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.v1796475447998.png?t=1796475450784",
-      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.v1796475447998.png?t=1796475450784",
-      "https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.v1796475447998.png"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.v1796478001992.png?t=1796478005321",
+      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.v1796478001992.png?t=1796478005321",
+      "https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.v1796478001992.png"
     ],
     "link": "",
     "position": "settings",
