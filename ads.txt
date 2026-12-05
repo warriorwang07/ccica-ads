@@ -13,19 +13,6 @@
     "enabled": true
   },
   {
-    "name": "设置面板 2026/12/5 21:40:05",
-    "img": "https://testingcf.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.v1796478001992.png?t=1796478005321",
-    "imgMirrors": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.v1796478001992.png?t=1796478005321",
-      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.v1796478001992.png?t=1796478005321",
-      "https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.v1796478001992.png"
-    ],
-    "link": "",
-    "position": "settings",
-    "weight": 1,
-    "enabled": true
-  },
-  {
     "name": "主位·上块 2026/12/5 22:28:34",
     "img": "https://testingcf.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_main_top.v1796480911165.png?t=1796480914110",
     "imgMirrors": [
@@ -35,6 +22,19 @@
     ],
     "link": "",
     "position": "main-top",
+    "weight": 1,
+    "enabled": true
+  },
+  {
+    "name": "设置面板 2026/12/5 22:28:47",
+    "img": "https://testingcf.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.v1796480924967.png?t=1796480927315",
+    "imgMirrors": [
+      "https://gh-proxy.com/https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.v1796480924967.png?t=1796480927315",
+      "https://cdn.jsdelivr.net/gh/warriorwang07/ccica-ads@main/images/ad_settings.v1796480924967.png?t=1796480927315",
+      "https://raw.githubusercontent.com/warriorwang07/ccica-ads/main/images/ad_settings.v1796480924967.png"
+    ],
+    "link": "",
+    "position": "settings",
     "weight": 1,
     "enabled": true
   }
